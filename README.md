@@ -123,6 +123,9 @@ if you prefer that route.
 
 ## Development
 
+For SWOC 2027, see the [open issues](https://github.com/pyarchana/gopher/issues?q=is%3Aissue+is%3Aopen+label%3Aswoc).
+[CONTRIBUTING.md](CONTRIBUTING.md) covers setup, tests and opening a pull request.
+
 ```bash
 uv run pytest
 uv run ruff check .
